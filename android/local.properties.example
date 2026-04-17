@@ -1,0 +1,4 @@
+# Copy this file to android/local.properties and adjust.
+# Android Studio usually creates local.properties for you with sdk.dir.
+# Add the following:
+# BACKEND_URL=http://10.0.2.2:8000
